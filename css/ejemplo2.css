@@ -1,0 +1,53 @@
+  body {
+      font-family: 'Outfit', sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+
+  .card {
+      border: none;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.9);
+      transition: transform 0.3s ease;
+  }
+
+  .card:hover {
+      transform: translateY(-5px);
+  }
+
+  .btn-primary {
+      background: linear-gradient(45deg, #4e54c8, #8f94fb);
+      border: none;
+      padding: 12px;
+      border-radius: 12px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+  }
+
+  .btn-primary:hover {
+      box-shadow: 0 5px 15px rgba(78, 84, 200, 0.4);
+      transform: scale(1.02);
+  }
+
+  .form-control {
+      border-radius: 10px;
+      padding: 12px;
+      border: 2px solid #eee;
+      transition: all 0.3s ease;
+  }
+
+  .form-control:focus {
+      border-color: #8f94fb;
+      box-shadow: 0 0 0 0.25rem rgba(143, 148, 251, 0.25);
+  }
+
+  .form-label {
+      font-weight: 600;
+      color: #444;
+      margin-bottom: 8px;
+  }
